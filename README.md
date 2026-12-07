@@ -10,7 +10,7 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 <!--
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=kukulak&theme=dark&hide_border=true)](https://git.io/streak-stats)
- -->
+
 
 
 
@@ -21,7 +21,7 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 </a>
 <br>
 <p></p>
-
+ -->
 
 <!--
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kukulak&show_icons=true&theme=dark)
@@ -91,11 +91,11 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 <p align="center">
 
 <a href="https://twitter.com/KukulakCero">
-  <img alt="KukulakCero | X" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" />
+  <img alt="KukulakCero | X" width="22px" src="https://cdn.simpleicons.org/x/ffffff" />
 </a>&nbsp;
 
 <a href="https://www.linkedin.com/in/christian-valderrama-9a066a19/">
-  <img alt="Valderrama LinkedIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" />
+  <img alt="Valderrama LinkedIN" width="22px" src="https://cdn.simpleicons.org/linkedin/0A66C2" />
 </a>&nbsp;
 
 <!--
@@ -104,12 +104,12 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
   <img alt="Insta" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" />
 </a>
 
--->
+
 
 <a href="https://www.youtube.com/channel/UCrPkqO_d-oMQVU29zAvUlEQ">
   <img alt="de diseño y codigo" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/youtube.svg" />
 </a>&nbsp;
-
+-->
  <!--
 <a href="mailto:kukulak.cero@gmail.com"> :envelope: </a>
 --> 
