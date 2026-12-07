@@ -16,7 +16,7 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 
 ### GitHub Stats &#x1f4c8;
 
-<a href="https://github.com/MartinHeinz/MartinHeinz">
+<a href="https://github.com/kukulak/kukulak">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kukulak&hide=java,html,tex&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=3" />
 </a>
 <br>
@@ -91,11 +91,11 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 <p align="center">
 
 <a href="https://twitter.com/KukulakCero">
-  <img alt="KukulakCero | Twitter" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg" />
+  <img alt="KukulakCero | X" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" />
 </a>&nbsp;
 
 <a href="https://www.linkedin.com/in/christian-valderrama-9a066a19/">
-  <img alt="Valderrama LinkedIN" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
+  <img alt="Valderrama LinkedIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" />
 </a>&nbsp;
 
 <!--
