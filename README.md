@@ -1,5 +1,6 @@
+<!--
 [![MasterHead](http://www.dannyychris.com/media/products/2021/03/19/fondo@2x.jpg)](https://github.com/kukulak?tab=repositories)
-
+-->
 ### KUKULAK / Christian Valderrama 👋
 
 Full Stack Developer, con Python y JavaScript.
