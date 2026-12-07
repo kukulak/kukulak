@@ -95,7 +95,7 @@ Estoy aprendiendo activamente frameworks y librerías como ReactJs, Django, Node
 </a>&nbsp;
 
 <a href="https://www.linkedin.com/in/christian-valderrama-9a066a19/">
-  <img alt="Valderrama LinkedIN" width="22px" src="https://cdn.simpleicons.org/linkedin/0A66C2" />
+  <img alt="Valderrama LinkedIN" width="22px" src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" />
 </a>&nbsp;
 
 <!--
